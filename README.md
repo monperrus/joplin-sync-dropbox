@@ -1,4 +1,4 @@
-# joplin-sync
+# joplin-sync-dropbox
 
 Python SDK for reading and writing [Joplin](https://joplinapp.org/) notes stored on Dropbox. Fully backward-compatible with Joplin's sync format — files written by this library are readable by the Joplin desktop, mobile, and CLI apps, and vice-versa.
 
