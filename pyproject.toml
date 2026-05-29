@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "joplin-sync-dropbox"
+version = "0.1.0"
+description = "Python SDK to read and write Joplin notes on Dropbox, fully backward-compatible with Joplin's sync format"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Martin Monperrus", email = "martin2020+claude@monperrus.net" },
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "dropbox>=12.0.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/monperrus/joplin-sync-dropbox"
+Repository = "https://github.com/monperrus/joplin-sync-dropbox"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["joplin_sync*"]
